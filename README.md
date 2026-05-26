@@ -1,2 +1,2 @@
-# playList
+# list
 Repositório do sistema de Playlist
